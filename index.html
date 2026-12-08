@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090812">
+<title>NEXUS AI</title>
+<style>
+:root{--bg:#090812;--panel:#131124;--panel2:#19162e;--line:#30284c;--purple:#a78bfa;--blue:#55c7ff;--text:#f7f4ff;--muted:#aaa4c0;--good:#7ee7bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#33235f 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1080px;margin:auto;padding:18px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:8px 0 18px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;font-size:20px}.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;color:#080713;font-size:23px;box-shadow:0 0 25px #865bff66}.status{border:1px solid #514078;color:#d3c4ff;border-radius:30px;padding:7px 11px;font-size:11px}.hero{padding:28px 0 18px}.eyebrow{color:var(--blue);font-size:11px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(29px,6vw,46px);line-height:1.08;margin:10px 0}.gradient{background:linear-gradient(90deg,#c2aaff,#63cfff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:650px;line-height:1.55;margin:8px 0 0}.layout{display:grid;grid-template-columns:225px 1fr;gap:16px;margin-top:12px}.side,.main{background:#100e1d;border:1px solid var(--line);border-radius:20px;padding:15px}.side h3{font-size:11px;color:var(--muted);letter-spacing:1.5px;margin:5px 8px 12px}.nav{display:flex;flex-direction:column;gap:7px}.nav button,.tool{border:1px solid transparent;background:transparent;color:var(--muted);text-align:left;padding:11px;border-radius:12px}.nav button.active,.nav button:hover{background:#211a39;border-color:#45366c;color:white}.nav span{display:inline-block;width:25px}.side-note{font-size:11px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line);margin-top:18px;padding-top:14px}.main{min-height:510px}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:15px}.section-head h2{margin:0;font-size:22px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}.tag{font-size:10px;color:var(--good);border:1px solid #28634f;padding:6px 9px;border-radius:20px;white-space:nowrap}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tool{background:linear-gradient(145deg,#1c1830,#121020);border:1px solid var(--line);padding:16px;min-height:118px}.tool:hover{border-color:#8065ca;transform:translateY(-1px)}.tool b{display:block;color:var(--text);margin:9px 0 4px}.tool small{color:var(--muted);line-height:1.4}.ico{font-size:23px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:14px;margin-top:12px}.field{width:100%;background:#0c0a16;border:1px solid #3b315b;color:white;border-radius:11px;padding:12px;outline:none}.field:focus{border-color:var(--purple)}textarea.field{min-height:115px;resize:vertical}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.primary{background:linear-gradient(100deg,#9868f5,#3aaeea);color:#080713;font-weight:800;border:0;border-radius:11px;padding:11px 16px}.secondary{background:#211b35;color:#e8e0ff;border:1px solid #493b6d;border-radius:11px;padding:10px 13px}.output{white-space:pre-wrap;line-height:1.6;color:#eee9ff;min-height:54px}.chatlog{display:flex;flex-direction:column;gap:9px;max-height:320px;overflow:auto}.bubble{max-width:90%;padding:11px 13px;border-radius:14px;line-height:1.5;font-size:14px;white-space:pre-wrap}.bot{background:#211a39;border:1px solid #45366c;align-self:flex-start}.user{background:#183047;border:1px solid #28516d;align-self:flex-end}.notice{font-size:11px;color:#c3bad8;line-height:1.5;margin-top:15px;padding:10px 12px;background:#171326;border-radius:10px;border-left:3px solid var(--purple)}.hidden{display:none}.footer{text-align:center;color:#746d89;font-size:11px;padding:18px 0 5px}
+@media(max-width:700px){.app{padding:13px}.layout{grid-template-columns:1fr}.side{padding:10px}.nav{display:grid;grid-template-columns:repeat(3,1fr)}.nav button{text-align:center;font-size:12px;padding:9px 4px}.nav span{display:block;width:auto;font-size:18px;margin-bottom:3px}.side h3,.side-note{display:none}.main{min-height:440px}.status{font-size:9px}.brand{font-size:17px}}
+@media(max-width:390px){.cards{grid-template-columns:1fr}.section-head{display:block}.tag{display:inline-block;margin-top:9px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">✦</div><div>NEXUS <span class="gradient">AI</span></div></div>
+ <div class="status">● PROTÓTIPO INTERATIVO</div>
+</header>
+<section class="hero">
+ <div class="eyebrow">SUA CENTRAL DE CRIATIVIDADE</div>
+ <h1>Ideias melhores.<br><span class="gradient">Possibilidades infinitas.</span></h1>
+ <p>Um espaço para organizar ideias, criar textos, estudar e preparar prompts. Escolha uma ferramenta para começar.</p>
+</section>
+<div class="layout">
+ <aside class="side">
+  <h3>MENU PRINCIPAL</h3>
+  <nav class="nav">
+   <button class="active" data-page="home"><span>⌂</span>Início</button>
+   <button data-page="chat"><span>✧</span>Chat IA</button>
+   <button data-page="text"><span>✎</span>Textos</button>
+   <button data-page="study"><span>▤</span>Estudos</button>
+   <button data-page="prompt"><span>▧</span>Prompts</button>
+   <button data-page="about"><span>ⓘ</span>Sobre</button>
+  </nav>
+  <div class="side-note">NEXUS AI está em fase inicial. As ferramentas desta versão funcionam localmente, sem conta e sem chave de API.</div>
+ </aside>
+ <main class="main">
+  <section id="home" class="page">
+   <div class="section-head"><div><h2>Bem-vindo ao NEXUS</h2><p>O que vamos criar hoje?</p></div><span class="tag">VERSÃO 0.1</span></div>
+   <div class="cards">
+    <button class="tool" data-go="chat"><span class="ico">✧</span><b>Chat IA</b><small>Converse com o assistente de demonstração.</small></button>
+    <button class="tool" data-go="text"><span class="ico">✎</span><b>Criador de textos</b><small>Monte legendas, mensagens e biografias.</small></button>
+    <button class="tool" data-go="study"><span class="ico">▤</span><b>Estudos</b><small>Organize um tema para revisar e aprender.</small></button>
+    <button class="tool" data-go="prompt"><span class="ico">▧</span><b>Prompts de imagem</b><small>Prepare descrições para geradores de imagem.</small></button>
+   </div>
+   <div class="notice">Esta versão é um protótipo funcional: ela gera modelos e respostas simples no próprio aparelho. Ainda não está conectada a um modelo de IA online.</div>
+  </section>
+  <section id="chat" class="page hidden">
+   <div class="section-head"><div><h2>Chat NEXUS</h2><p>Escreva uma mensagem para testar o assistente.</p></div><span class="tag">MODO LOCAL</span></div>
+   <div class="panel"><div id="chatlog" class="chatlog"><div class="bubble bot">Olá! Sou o assistente de demonstração do NEXUS AI. Posso ajudar a organizar ideias, criar textos e sugerir próximos passos. O que você quer fazer?</div></div>
+   <div class="row"><input id="chatinput" class="field" style="flex:1;min-width:150px" placeholder="Digite sua mensagem..." maxlength="600"><button class="primary" id="send">Enviar</button></div></div>
+   <div class="notice">As respostas do chat são pré-programadas e limitadas. Para conversar com uma IA real, será necessário conectar um serviço autorizado por meio de um servidor seguro.</div>
+  </section>
+  <section id="text" class="page hidden">
+   <div class="section-head"><div><h2>Criador de textos</h2><p>Escolha o tipo e diga o assunto.</p></div></div>
+   <div class="panel">
+    <label for="texttype">Tipo de texto</label><select id="texttype" class="field" style="margin:7px 0 12px"><option value="legenda">Legenda para rede social</option><option value="bio">Biografia curta</option><option value="mensagem">Mensagem de apoio</option><option value="ideia">Ideias de conteúdo</option></select>
+    <label for="texttopic">Assunto ou contexto</label><textarea id="texttopic" class="field" placeholder="Ex.: vídeo sobre aprender algo novo..." maxlength="500"></textarea>
+    <div class="row"><button class="primary" id="maketext">Criar rascunho</button><button class="secondary" id="copytext">Copiar resultado</button></div>
+   </div><div class="panel"><b>Seu rascunho</b><p id="textout" class="output">O resultado aparecerá aqui.</p></div>
+  </section>
+  <section id="study" class="page hidden">
+   <div class="section-head"><div><h2>Estudos</h2><p>Transforme um tema em um pequeno plano de revisão.</p></div></div>
+   <div class="panel"><label for="subject">Matéria ou tema</label><input id="subject" class="field" style="margin:7px 0 12px" placeholder="Ex.: Revolução Industrial"><button class="primary" id="makestudy">Montar plano</button></div>
+   <div class="panel"><b>Plano de estudo</b><div id="studyout" class="output">Seu plano aparecerá aqui.</div></div>
+  </section>
+  <section id="prompt" class="page hidden">
+   <div class="section-head"><div><h2>Gerador de prompts</h2><p>Monte uma descrição para usar em um gerador de imagens.</p></div></div>
+   <div class="panel"><label for="imageidea">O que você quer criar?</label><textarea id="imageidea" class="field" placeholder="Ex.: uma cidade futurista à noite..." maxlength="500"></textarea><label for="imagestyle" style="display:block;margin-top:12px">Estilo visual</label><select id="imagestyle" class="field" style="margin:7px 0 12px"><option>cinematográfico realista</option><option>ilustração digital</option><option>anime</option><option>3D futurista</option><option>minimalista</option></select><div class="row"><button class="primary" id="makeprompt">Gerar prompt</button><button class="secondary" id="copyprompt">Copiar</button></div></div>
+   <div class="panel"><b>Prompt pronto</b><p id="promptout" class="output">Seu prompt aparecerá aqui.</p></div>
+  </section>
+  <section id="about" class="page hidden">
+   <div class="section-head"><div><h2>Sobre o projeto</h2><p>NEXUS AI · versão inicial</p></div></div>
+   <div class="panel"><p>O NEXUS AI é um projeto em construção para reunir ferramentas de produtividade e criatividade em um só lugar.</p><p><b>O que já funciona:</b> navegação, criador de rascunhos, plano de estudos básico, gerador de prompts e chat demonstrativo.</p><p><b>O que falta:</b> integração com IA real, servidor seguro, testes em diferentes celulares e publicação.</p></div>
+   <div class="notice">Não coloque senhas, chaves de API ou dados pessoais neste protótipo. A conexão com serviços externos deve ser feita por um backend seguro e com a ajuda de um responsável adulto, quando exigido pelo serviço.</div>
+  </section>
+ </main>
+</div>
+<div class="footer">NEXUS AI · FEITO PARA COMEÇAR PEQUENO E EVOLUIR COM SEGURANÇA</div>
+</div>
+<script>
+const pages=[...document.querySelectorAll('.page')], nav=[...document.querySelectorAll('[data-page]')];
+function go(id){pages.forEach(p=>p.classList.toggle('hidden',p.id!==id));nav.forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
+nav.forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+function addBubble(text,kind){const d=document.createElement('div');d.className='bubble '+kind;d.textContent=text;const log=document.getElementById('chatlog');log.appendChild(d);log.scrollTop=log.scrollHeight}
+function reply(s){const t=s.toLowerCase();if(/oi|olá|ola|bom dia|boa tarde/.test(t))return 'Olá! Que bom ter você por aqui. Quer criar um texto, organizar os estudos ou desenvolver uma ideia?';if(/obrigad/.test(t))return 'Por nada! Posso ajudar a transformar sua próxima ideia em um plano simples.';if(/tiktok|vídeo|video|conteúdo|conteudo/.test(t))return 'Uma boa ideia é começar com um vídeo curto: apresente uma dúvida comum, mostre uma dica prática e termine convidando as pessoas a comentar. Quer que eu monte um roteiro?';if(/estud|prova|escola|matéria|materia/.test(t))return 'Vamos dividir o tema em partes pequenas: primeiro entenda os conceitos, depois faça um resumo com suas palavras e finalize com algumas perguntas de revisão. Qual é a matéria?';if(/app|aplicativo|nexus/.test(t))return 'Para evoluir o NEXUS AI, escolha uma função principal, teste com algumas pessoas e anote o que elas sentem falta. Depois podemos planejar a próxima versão.';return 'Entendi sua mensagem. Nesta versão de demonstração eu ainda não tenho uma IA online conectada, então minhas respostas são limitadas. Posso ajudar com os geradores de texto, estudos e prompts no menu.'}
+function send(){const el=document.getElementById('chatinput'),s=el.value.trim();if(!s)return;addBubble(s,'user');el.value='';setTimeout(()=>addBubble(reply(s),'bot'),180)}
+document.getElementById('send').addEventListener('click',send);document.getElementById('chatinput').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
+document.getElementById('maketext').addEventListener('click',()=>{const topic=document.getElementById('texttopic').value.trim(),type=document.getElementById('texttype').value;let out;if(!topic)out='Escreva um assunto para criar seu rascunho.';else if(type==='legenda')out=`Às vezes, uma pequena ideia pode virar algo incrível. ✨\n\nHoje: ${topic}\n\nO que você acha?`;else if(type==='bio')out=`✨ ${topic}\n🚀 Aprendendo, criando e evoluindo\n💡 Um passo de cada vez`;else if(type==='mensagem')out=`Quero que você saiba que ${topic}. Não precisa resolver tudo de uma vez. Vá no seu tempo, reconheça cada pequeno avanço e lembre-se de que pedir apoio também é uma atitude de coragem.`;else out=`Ideias de conteúdo sobre ${topic}:\n1. Explique uma curiosidade sobre o assunto.\n2. Mostre 3 dicas para iniciantes.\n3. Responda a uma dúvida frequente.\n4. Conte um erro comum e como evitá-lo.\n5. Faça um passo a passo rápido.`;document.getElementById('textout').textContent=out});
+document.getElementById('copytext').addEventListener('click',()=>copy(document.getElementById('textout').textContent));
+document.getElementById('makestudy').addEventListener('click',()=>{const s=document.getElementById('subject').value.trim();document.getElementById('studyout').textContent=s?`Plano rápido para: ${s}\n\n1. Leia uma explicação introdutória e identifique as palavras-chave.\n2. Escreva um resumo curto com suas próprias palavras.\n3. Liste três dúvidas para pesquisar ou perguntar ao professor.\n4. Tente explicar o tema sem olhar suas anotações.\n5. Revise os pontos mais difíceis depois.\n\nDica: faça pausas e adapte o plano ao tempo que você tem.`:'Digite uma matéria ou tema primeiro.'});
+document.getElementById('makeprompt').addEventListener('click',()=>{const idea=document.getElementById('imageidea').value.trim(),style=document.getElementById('imagestyle').value;document.getElementById('promptout').textContent=idea?`${idea}, estilo ${style}, composição bem definida, iluminação expressiva, detalhes nítidos, cores harmoniosas, enquadramento profissional, alta qualidade visual.`:'Descreva a imagem que deseja criar.'});
+document.getElementById('copyprompt').addEventListener('click',()=>copy(document.getElementById('promptout').textContent));
+function copy(t){if(!navigator.clipboard){alert('Selecione e copie o texto manualmente.');return}navigator.clipboard.writeText(t).then(()=>alert('Texto copiado!')).catch(()=>alert('Não foi possível copiar automaticamente. Selecione o texto e copie.'))}
+</script>
+</body>
+</html>
